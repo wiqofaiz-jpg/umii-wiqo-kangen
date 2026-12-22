@@ -1,1 +1,0 @@
-# umii-wiqo-kangen
